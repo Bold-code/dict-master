@@ -1,6 +1,0 @@
-<Solution>
-  <Project Path="dict/dict.csproj" />
-  <Project Path="dictsetup/dictsetup.vdproj" Type="Installer">
-    <Build />
-  </Project>
-</Solution>
